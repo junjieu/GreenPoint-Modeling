@@ -1,7 +1,17 @@
 # GreenPoint Modeling
 
-[中文](README.md) · [Demo](DEMO.md) · [Changes](CHANGELOG.md) · [Roadmap](ROADMAP.md)
+[中文](README.md) · [Demo](DEMO.md) · [Changelog](CHANGELOG.md) · [Product roadmap](ROADMAP.md)
 
-GreenPoint is a proprietary commercial modeling project for product designers on HarmonyOS computers. It aims to support offline solid modeling, curve and surface editing, and parametric rebuilds. Native NURBS modeling is a development goal. Device validation is pending.
+GreenPoint Modeling is a proprietary commercial application designed for native NURBS 3D modeling on Huawei HarmonyOS. It aims to let product designers work offline with solids, edit curves and surfaces, and rebuild models after parameter changes.
 
-No public build is available here.
+## Start with a plate
+
+Pass a rectangular tool through a plate. Intersect the two solids to see the material inside the cut, or subtract the tool to leave a square hole. The [Boolean demo](DEMO.md) compares the volumes from four operations.
+
+## Current status
+
+HarmonyOS device testing is in preparation. It will cover keyboard and pointer input, offline saving, rebuilding and STEP exchange. The demo uses local calculations. No public build is available.
+
+This repository contains product information only. To report an issue, include your environment, steps, expected behavior and actual result. Omit client models and personal information.
+
+© 2026 GreenPoint Modeling. All rights reserved.
