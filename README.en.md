@@ -14,4 +14,6 @@ HarmonyOS device testing is in preparation. It will cover keyboard and pointer i
 
 This repository contains product information only. To report an issue, include your environment, steps, expected behavior and actual result. Omit client models and personal information.
 
+**Founder & Product Designer — 欧然（Ran Ou）**  
+First publicly announced on December 14, 2026.  
 © 2026 GreenPoint Modeling. All rights reserved.

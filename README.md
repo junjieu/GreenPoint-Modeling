@@ -14,4 +14,6 @@
 
 本页只提供产品资料。请通过 Issues 反馈使用环境、复现步骤、预期和实际结果，请勿附带客户模型或私人信息。
 
-© 2026 绿点建模。保留所有权利。
+**Founder & Product Designer — 欧然（Ran Ou）**  
+First publicly announced on December 14, 2026.  
+© 2026 GreenPoint Modeling. All rights reserved.
